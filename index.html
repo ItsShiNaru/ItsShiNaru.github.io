@@ -1,17 +1,96 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Mahdi GH — Computer Engineering Student and Developer</title>
-<meta name="description" content="Personal website of Mahdi GH, a computer engineering student and developer." />
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}main{max-width:760px;margin:auto;padding:72px 24px}h1{font-size:3rem;margin:0 0 12px}.role{color:#38bdf8;font-size:1.25rem}p,li{line-height:1.8;color:#cbd5e1}a.btn{display:inline-block;margin-top:20px;background:#38bdf8;color:#082f49;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700}section{margin-top:40px}</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahdi GH — Computer Engineering Student &amp; Developer</title>
+<meta name="description" content="Personal website of Mahdi GH, a computer engineering student and developer building web tools, Telegram automation and open-source projects.">
+<style>
+:root{--bg:#07151c;--panel:#0c2230;--panel2:#0f2c3e;--ink:#eef7f5;--muted:#a9c4c2;--turq:#2dd4bf;--lapis:#38bdf8;--gold:#e7c46a;--line:rgba(45,212,191,.22)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.22),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(45,212,191,.16),transparent 60%),var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--turq);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;backdrop-filter:blur(10px);background:rgba(7,21,28,.78);border-bottom:1px solid var(--line);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.brand span{color:var(--gold)}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+nav .links a{color:var(--muted)}nav .links a:hover{color:var(--ink);text-decoration:none}
+.hero{padding:84px 0 54px}
+.eyebrow{color:var(--gold);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.05;margin:.35em 0 .3em}
+h1 .grad{background:linear-gradient(90deg,var(--turq),var(--lapis));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:1.18rem;color:var(--muted);max-width:44rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;font-weight:700;border:1px solid var(--line)}
+.btn.primary{background:linear-gradient(90deg,var(--turq),var(--lapis));color:#04202b;border:none}
+.btn.ghost{color:var(--ink);background:rgba(255,255,255,.03)}
+section{padding:38px 0}
+h2{font-size:1.7rem;margin:0 0 6px}
+.sub{color:var(--muted);max-width:44rem;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:.1em 0 .4em;font-size:1.12rem}
+.card p{color:var(--muted);margin:.3em 0}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(231,196,106,.4);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+ul.clean{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+ul.clean li{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted)}
+ul.clean b{color:var(--ink);display:block}
+.now{border-left:3px solid var(--gold);padding:6px 0 6px 18px;color:var(--muted);max-width:46rem}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:.95rem;margin-top:30px}
+@media (prefers-color-scheme:light){:root{--bg:#f4f8f7;--panel:#ffffff;--panel2:#eef6f4;--ink:#0b2530;--muted:#43636b;--line:rgba(13,116,110,.25)}header{background:rgba(244,248,247,.85)}}
+</style>
 </head>
-<body><main>
-<h1>Mahdi GH</h1>
-<p class="role">Computer Engineering Student &amp; Developer</p>
-<p>Hello! I am Mahdi GH, a computer engineering student and developer interested in building software, learning new technologies, and creating useful projects for the web.</p>
-<a class="btn" href="https://github.com/ItsShiNaru">View my GitHub profile</a>
-<section><h2>About</h2><p>I enjoy programming, problem solving, and exploring how modern software is designed and built. This site is my personal home on the web.</p></section>
-<section><h2>Interests</h2><ul><li>Software development</li><li>Computer engineering</li><li>Web technologies</li><li>Open-source projects</li></ul></section>
-</main></body></html>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">Mahdi <span>GH</span></a>
+<div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="https://github.com/ItsShiNaru">GitHub</a></div>
+</nav></div></header>
+
+<main class="wrap">
+<div class="hero">
+<div class="eyebrow">Computer Engineering Student &amp; Developer</div>
+<h1>Hi, I&rsquo;m Mahdi GH.<br>I build <span class="grad">useful software</span> for the web.</h1>
+<p class="lede">I&rsquo;m a computer engineering student who enjoys turning small ideas into working tools &mdash; from Telegram automation and personal dashboards to experiments with modern web technologies and free-tier cloud infrastructure.</p>
+<div class="cta">
+<a class="btn primary" href="https://github.com/ItsShiNaru">View my GitHub profile</a>
+<a class="btn ghost" href="#projects">See what I&rsquo;m building</a>
+</div>
+</div>
+
+<section id="about">
+<h2>About</h2>
+<p class="sub">I enjoy programming, problem solving, and exploring how modern software is designed and built. This site is my personal home on the web: a place to collect what I&rsquo;m learning, what I&rsquo;m building, and where to find my work. I care about software that is simple to use, honest about what it does, and easy to maintain &mdash; and I learn best by shipping real projects and improving them in the open.</p>
+</section>
+
+<section id="projects">
+<h2>What I&rsquo;m building</h2>
+<p class="sub">A few directions my recent work has taken:</p>
+<div class="grid">
+<article class="card"><span class="tag">Automation</span><h3>Telegram assistant bot</h3><p>A personal Telegram bot with a private dashboard mini-app, task queues, reminders and channel-posting tools, running on a serverless webhook architecture with Cloudflare Workers, Queues and D1.</p></article>
+<article class="card"><span class="tag">Web</span><h3>Personal website</h3><p>This site &mdash; a lightweight, fast personal page published with GitHub Pages, designed to stay simple while growing with my projects.</p></article>
+<article class="card"><span class="tag">Infrastructure</span><h3>Free-tier cloud experiments</h3><p>Hands-on exploration of what modern free tiers can really do: serverless workers, queues, databases and CI, and how to build reliable services within their limits.</p></article>
+<article class="card"><span class="tag">Open source</span><h3>Learning in the open</h3><p>I follow open-source tooling for AI-assisted development and design, and apply those workflows to my own projects to build cleaner, better-tested code.</p></article>
+</div>
+</section>
+
+<section id="interests">
+<h2>Interests</h2>
+<ul class="clean">
+<li><b>Software development</b>Designing and shipping practical tools end to end.</li>
+<li><b>Computer engineering</b>How systems work, from hardware up to the cloud.</li>
+<li><b>Web technologies</b>Modern front-end design and serverless back ends.</li>
+<li><b>Open-source projects</b>Learning from, and contributing to, public code.</li>
+</ul>
+</section>
+
+<section>
+<h2>Currently</h2>
+<p class="now">Studying computer engineering, improving my Telegram automation stack, and expanding this site into a fuller portfolio of projects and notes. The best place to follow along is my <a href="https://github.com/ItsShiNaru">GitHub profile</a>.</p>
+</section>
+</main>
+
+<footer><div class="wrap">Mahdi GH &middot; Personal website &middot; Built with plain HTML &amp; CSS and published on GitHub Pages.</div></footer>
+</body>
+</html>
